@@ -1,12 +1,13 @@
-## Office Language Doctor
+**Office Language Doctor**
 
-**0.5.0 Community Edition**
+- [[Home]]
+- [[Supported Formats|Supported-Formats]]
+- [[Validation and Limits|Validation-and-Limits]]
+- [[Privacy and Licensing|Privacy-and-Licensing]]
+- [[Development]]
 
-- [Home](Home)
-- [Getting Started](Getting-Started)
-- [Supported Formats](Supported-Formats)
-- [Privacy and Limitations](Privacy-and-Limitations)
-- [Development](Development)
-- [License and Feedback](License-and-Feedback)
+---
 
-[Live app](https://nfreakz.github.io/office-language-doctor/) · [Product page](https://cecolab.cat/software/office-language-doctor/)
+[Public app](https://language-doctor.cecolab.cat/)  
+[Source](https://github.com/Nfreakz/office-language-doctor)  
+[Issues](https://github.com/Nfreakz/office-language-doctor/issues)

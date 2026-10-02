@@ -1,29 +1,28 @@
 # Office Language Doctor
 
-<p align="center"><img src="https://raw.githubusercontent.com/Nfreakz/office-language-doctor/main/public/favicon.svg" width="88" height="88" alt="Office Language Doctor icon"></p>
+**Office Language Doctor 0.5.0 Community Edition** is a NeoRS open-source browser tool for auditing and repairing wrong proofing-language metadata in Microsoft Office, OpenDocument and RTF files.
 
-**0.5.0 Community Edition** · Created and maintained by **NeoRS**.
+[Open the public app](https://language-doctor.cecolab.cat/) · [Source code](https://github.com/Nfreakz/office-language-doctor) · [Report an issue](https://github.com/Nfreakz/office-language-doctor/issues)
 
-Audit and repair proofing-language metadata in Word, PowerPoint, OpenDocument and RTF documents. Files are processed locally in your browser.
+## Current state
 
-[Open the app](https://nfreakz.github.io/office-language-doctor/) · [Product page](https://cecolab.cat/software/office-language-doctor/) · [Report an issue](https://github.com/Nfreakz/office-language-doctor/issues)
+- Public URL: **https://language-doctor.cecolab.cat/**
+- Version: **0.5.0 Community Edition**
+- License: **MPL-2.0**
+- Repairable formats: **17**
+- Processing: **local in the browser**
+- Backend / account / document upload: **none**
 
-![Office Language Doctor interface](https://raw.githubusercontent.com/Nfreakz/office-language-doctor/main/docs/assets/office-language-doctor-preview.webp)
+## Highlights
 
-## Documentation
+- audits stored proofing-language metadata;
+- conservative Smart Fix with explicit Catalan / Valencian choice;
+- local CSV and JSON audit reports;
+- exact ODP slide and ODS sheet + cell/range locations;
+- repaired downloads preserve supported extensions and MIME types;
+- DOCM and PPTM real VBA execution validated before and after public-web repair;
+- OpenDocument template variants validated with a real LibreOffice 25.2.3.2 engine round-trip.
 
-- [Getting Started](Getting-Started): audit a document and download a repaired copy.
-- [Supported Formats](Supported-Formats): coverage and representative validation.
-- [Privacy and Limitations](Privacy-and-Limitations): local processing and detection limits.
-- [Development](Development): setup, checks and project structure.
-- [License and Feedback](License-and-Feedback): MPL-2.0 and the Issues-only contribution policy.
+![Office Language Doctor](https://language-doctor.cecolab.cat/social-preview.jpg)
 
-## Current release
-
-Version **0.5.0 Community Edition** was published on **30 September 2026**. It supports 17 formats, conservative Smart Fix, explicit Catalan/Valencian review, stored-language diagnostics and local CSV/JSON audit exports.
-
-ODP fragments include numbered slide locations; ODS fragments include sheet names. RTF has passed representative manual validation in Microsoft Word.
-
-Repair changes selected proofing-language metadata without rewriting the text. The app has no document-upload endpoint, backend or account system.
-
-See the [changelog](https://github.com/Nfreakz/office-language-doctor/blob/main/CHANGELOG.md) for release details and the [license policy](https://github.com/Nfreakz/office-language-doctor/blob/main/docs/LICENSING.md) for Community Edition terms.
+Use the sidebar for format coverage, validation boundaries, privacy/licensing and development notes.

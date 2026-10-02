@@ -1,55 +1,48 @@
 # Development
 
-Office Language Doctor is a Vite + TypeScript browser application. Use Node.js 22 and npm.
+Office Language Doctor is a browser-first TypeScript/Vite application.
 
-## Setup
+## Main architecture
 
-```sh
-npm install
-npm run dev
-```
+- `src/lib/document/engine.ts`: format router
+- `src/lib/language/detect.ts`: advisory detector
+- `src/lib/language/smart-fix.ts`: Smart Fix policy
+- `src/lib/docx/*`: Word OOXML
+- `src/lib/pptx/*`: PowerPoint OOXML
+- `src/lib/odf/*`: OpenDocument
+- `src/lib/rtf/*`: RTF
+- `src/lib/report/audit.ts`: CSV/JSON audit exports
 
-## Checks and build
+## CI
 
-```sh
-npm run check:xml
-npm run check:detector
-npm run check:docx
-npm run check:odf
-npm run check:variants
-npm run check:smart-fix
-npm run check:diagnostics
-npm run check:report
-npm run check:rtf
-npm run check:public-ui
-npm run build
-```
+Project validation runs on the approved Windows self-hosted runner `DESKTOP-0NEP6ON`.
 
-Checks cover XML patching, detector calibration, format scanning and repair, macro-binary preservation, Smart Fix, locations and language sources, reports, RTF, public UI and the production build.
+Normal CI covers:
 
-## Architecture
+- PowerPoint XML regression;
+- language detector;
+- Word scan/repair;
+- OpenDocument scan/repair;
+- format variants and macro-binary preservation;
+- Smart Fix policy;
+- diagnostic labels;
+- report exports;
+- RTF scan/repair;
+- public landing page;
+- production build.
 
-| Area | Responsibility |
-| --- | --- |
-| src/lib/document/ | Shared types, labels and engine routing |
-| src/lib/language/ | Local detection and Smart Fix policy |
-| src/lib/docx/ | Word OOXML |
-| src/lib/pptx/ | PowerPoint OOXML |
-| src/lib/odf/ | OpenDocument styles, scanning and repair |
-| src/lib/rtf/ | Parser, language mapping and repair |
-| src/lib/report/ | Local CSV/JSON exports |
-| src/main.ts, src/style.css | UI and styles |
+The repository does not execute untrusted pull-request code on the self-hosted runner.
 
-## CI and publication
+## Deployment
 
-Validation runs on the project's approved local Windows runner. Untrusted pull-request code is not executed on that machine. GitHub Pages is built by the deployment workflow and published from gh-pages.
+The local runner builds Vite and publishes the generated site to `gh-pages`.
 
-## Release policy
+The custom domain is preserved through `public/CNAME`:
 
-The rebuilt repository starts with **0.5.0 Community Edition**, published on 30 September 2026. The v0.5.0 tag pins the release baseline. Later changes accumulate under Unreleased; isolated changes do not automatically increase the package version.
+**https://language-doctor.cecolab.cat/**
 
-## Remaining validation
+The deployment also publishes `robots.txt`, `sitemap.xml` and the social preview image.
 
-Live VBA execution and representative manual OTT/OTP/OTS template checks remain pending. Keep XLSX audit-only work separate from metadata repair. Finer ODS cell coordinates require safe handling of repeated rows/columns and merged cells.
+## Version policy
 
-[Home](Home) · [License and Feedback](License-and-Feedback)
+The current package version remains **0.5.0**. Post-release work accumulates under **Unreleased** until a deliberate next release.
