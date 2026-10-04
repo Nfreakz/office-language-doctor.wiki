@@ -17,6 +17,8 @@
 
 - audits stored proofing-language metadata;
 - conservative Smart Fix with explicit Catalan / Valencian choice;
+- context-aware Word detection can recover short or ambiguous runs from reliable same-paragraph text;
+- contextual Word suggestions are visibly marked and always require review;
 - local CSV and JSON audit reports;
 - exact ODP slide and ODS sheet + cell/range locations;
 - repaired downloads preserve supported extensions and MIME types;
@@ -24,5 +26,3 @@
 - OpenDocument template variants validated with a real LibreOffice 25.2.3.2 engine round-trip.
 
 ![Office Language Doctor](https://language-doctor.cecolab.cat/social-preview.jpg)
-
-Use the sidebar for format coverage, validation boundaries, privacy/licensing and development notes.
